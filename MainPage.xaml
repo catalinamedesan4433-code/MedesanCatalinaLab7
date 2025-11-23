@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MedesanCatalinaLab7.MainPage"
+             Title="Pagina mea">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,20"
+            Spacing="25"
+            VerticalOptions="Center">
+
+            <!-- Imagine personalizată -->
+            <Image
+                Source="flower.jpg"
+                HeightRequest="200"
+                Aspect="AspectFit"
+                SemanticProperties.Description="O floare frumoasă" />
+
+            <!-- Text personalizat -->
+            <Label
+                Text="Bine ai venit în aplicația mea!"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="Purple" />
+
+            <Label
+                Text="Creat de Medesan Catalina"
+                FontSize="20"
+                HorizontalOptions="Center"
+                TextColor="DarkSlateGray" />
+
+            <!-- Păstrăm butonul pentru demo -->
+            <Button
+                x:Name="CounterBtn"
+                Text="Apasă aici"
+                SemanticProperties.Hint="Numără de câte ori ai apăsat"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
